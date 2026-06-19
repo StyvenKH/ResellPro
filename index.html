@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ResellPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>ResellPro</h2>
+
+<ul>
+<li>📊 Dashboard</li>
+<li>📦 Stock</li>
+<li>💰 Marges</li>
+<li>🔍 Scanner</li>
+<li onclick="window.location.href='website-builder.html'">
+🌐 Générateur de sites
+</li>
+<li>⚙️ Paramètres</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="cards">
+
+<div class="card gradient">
+<h3>Produits</h3>
+<h1 id="totalProducts">0</h1>
+</div>
+
+<div class="card blue">
+<h3>Profit Total</h3>
+<h1 id="totalProfit">0€</h1>
+</div>
+
+<div class="card purple">
+<h3>Stock</h3>
+<h1 id="totalStock">0</h1>
+</div>
+
+</div>
+
+<div class="chart-card">
+<canvas id="salesChart"></canvas>
+</div>
+
+<div class="form-card">
+
+<input id="name" placeholder="Produit">
+
+<input id="buy" type="number"
+placeholder="Prix achat">
+
+<input id="sell" type="number"
+placeholder="Prix vente">
+
+<input id="qty" type="number"
+placeholder="Quantité">
+
+<button onclick="addProduct()">
+Ajouter Produit
+</button>
+
+</div>
+
+<div id="products"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

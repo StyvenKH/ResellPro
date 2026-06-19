@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Constructeur de Site</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="builder.css">
+
+</head>
+
+<body>
+
+
+<h2>🌐 Builder</h2>
+
+<div class="builder-sidebar">
+
+
+<!-- ELEMENTS -->
+
+<button
+class="menu-btn"
+onclick="toggleMenu()">
+
+➕ Ajouter un élément
+
+</button>
+
+<div
+id="creationMenu"
+class="creation-menu">
+
+<button onclick="addTitle()">
+📝 Titre
+</button>
+
+<button onclick="addText()">
+📄 Texte
+</button>
+
+<button onclick="addButton()">
+🔘 Bouton
+</button>
+
+<button onclick="addImage()">
+🖼️ Image
+</button>
+
+<button onclick="addForm()">
+📋 Formulaire
+</button>
+
+<button onclick="addCard()">
+📦 Card
+</button>
+
+<button onclick="addGallery()">
+🖼️ Galerie
+</button>
+
+<button onclick="addFooter()">
+🦶 Footer
+</button>
+
+</div>
+
+<!-- STYLE -->
+
+<button
+class="menu-btn"
+onclick="toggleStyleMenu()">
+
+🎨 Style
+
+</button>
+
+<div
+id="styleMenu"
+class="creation-menu">
+
+<button onclick="openColors()">
+🎨 Couleurs
+</button>
+
+<button onclick="openFonts()">
+🔤 Polices
+</button>
+
+<button onclick="openSize()">
+📏 Tailles
+</button>
+
+<button onclick="openSpacing()">
+📦 Espacement
+</button>
+
+<button onclick="openGradient()">
+🌈 Dégradés
+</button>
+
+<button onclick="openShadow()">
+✨ Ombres
+</button>
+
+<button onclick="openAnimation()">
+🎬 Animations
+</button>
+
+<button onclick="openResponsive()">
+📱 Responsive
+</button>
+
+</div>
+
+<div
+id="creationMenu"
+class="creation-menu">
+
+<button onclick="addTitle()">
+📝 Titre
+</button>
+
+<button onclick="addText()">
+📄 Texte
+</button>
+
+<button onclick="addButton()">
+🔘 Bouton
+</button>
+
+<button onclick="addImage()">
+🖼️ Image
+</button>
+
+<button onclick="addForm()">
+📋 Formulaire
+</button>
+
+<button onclick="addCard()">
+📦 Card
+</button>
+
+<button onclick="addGallery()">
+🖼️ Galerie
+</button>
+
+<button onclick="addFooter()">
+🦶 Footer
+</button>
+
+</div>
+
+<button onclick="exportSite()">
+Exporter HTML
+</button>
+
+<button onclick="saveSite()">
+Sauvegarder
+</button>
+
+<button onclick="publishSite()">
+🌐 Publier
+</button>
+
+<button onclick="loadMySites()">
+🌐 Mes Sites
+</button>
+
+<div id="mySites"></div>
+
+<button onclick="showTemplates()">
+🎨 Templates
+</button>
+
+<button onclick="window.location.href='index.html'">
+Dashboard
+</button>
+</div>
+
+</div>
+
+<div class="builder-main">
+
+<div class="topbar">
+
+<input
+id="siteName"
+placeholder="Nom du site">
+
+</div>
+
+<div
+id="workspace"
+class="workspace">
+
+<div class="drop-message">
+
+Glissez vos éléments ici
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="builder.js"></script>
+
+</body>
+
+</html>
